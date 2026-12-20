@@ -1,0 +1,157 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, viewport-fit=cover"
+    />
+    <meta name="theme-color" content="#3b1d5e" />
+    <title>Dhabu's Birthday 🎂</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;700;800&family=Caveat:wght@500;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body class="theme-light">
+    <div id="stars" aria-hidden="true"></div>
+
+    <div id="wipe" aria-hidden="true"><span>💗</span></div>
+<main id="app">
+      <!-- 1. Intro -->
+      <section class="scene active" id="s-intro" data-next="s-cake">
+        <div class="intro-top">
+          <div class="float-heart" id="introHeart">💖</div>
+          <h1 class="big-wish" id="bigWish" aria-label="Happy Birthday"></h1>
+        </div>
+        <div class="tree-wrap" id="treeWrap" aria-hidden="true">
+          <svg
+            class="trunk"
+            viewBox="0 0 200 260"
+            preserveAspectRatio="xMidYMax meet"
+          >
+            <path
+              d="M100 260 C98 200 102 160 100 110 M100 170 C80 150 60 135 40 100 M100 150 C120 130 145 120 165 85 M100 125 C90 105 85 90 70 65 M100 115 C112 95 120 80 135 55"
+              fill="none"
+              stroke="#7a2e4a"
+              stroke-width="7"
+              stroke-linecap="round"
+              class="branch"
+            />
+          </svg>
+          <div class="hearts" id="treeHearts"></div>
+        </div>
+        <div class="intro-bottom">
+          <p class="eyebrow">it's officially your day</p>
+          <h2 class="name-line">
+            Happy Birthday,<br /><span data-bind="name"></span>
+          </h2>
+          <p class="sub">
+            and just like that, you're turning <span data-bind="age"></span> ✨
+          </p>
+        </div>
+        <p class="hint">tap anywhere to continue</p>
+      </section>
+
+      <!-- 2. Cake -->
+      <section class="scene" id="s-cake" data-next="s-balloons">
+        <h2 class="title">First things first 🎂</h2>
+        <div class="cake" id="cake">
+          <div class="flame" id="flame"></div>
+          <div class="candle"></div>
+          <div class="layer top"><i></i></div>
+          <div class="layer mid"></div>
+          <div class="layer bot"></div>
+          <div class="plate"></div>
+        </div>
+        <p class="caption" id="cakeCaption">Baking something sweet…</p>
+        <p class="hint" id="cakeHint">tap anywhere to continue</p>
+      </section>
+
+      <!-- 3. Balloons -->
+      <section class="scene" id="s-balloons">
+        <h2 class="title">Pop the balloons 🎈</h2>
+        <p class="subtitle" id="balloonSub"></p>
+        <div class="balloon-field" id="balloonField"></div>
+        <ul class="reasons" id="reasons"></ul>
+        <p class="more" id="moreReasons">…and a thousand more reasons 💛</p>
+        <button class="btn" id="balloonsNext" hidden>Keep going 💛</button>
+      </section>
+
+      <!-- 4. Memory lane -->
+      <section class="scene" id="s-memories">
+        <h2 class="title">A walk down memory lane</h2>
+        <p class="subtitle">a moment worth keeping 💫</p>
+        <div class="lights" aria-hidden="true"></div>
+        <div class="gallery" id="gallery">
+          <div class="track" id="track"></div>
+        </div>
+        <div class="dots" id="dots"></div>
+        <button class="btn" id="memNext">Keep going 💛</button>
+      </section>
+
+      <!-- 5. Letter -->
+      <section class="scene" id="s-letter">
+        <h2 class="title">One last thing, <span data-bind="name"></span>…</h2>
+        <p class="subtitle">
+          <span data-bind="from"></span> wrote you a letter.
+        </p>
+        <div
+          class="envelope"
+          id="envelope"
+          role="button"
+          tabindex="0"
+          aria-label="Open your letter"
+        >
+          <div class="env-back"></div>
+          <div class="env-paper"></div>
+          <div class="env-front"></div>
+          <div class="env-flap"></div>
+          <div class="seal">❤</div>
+        </div>
+        <p class="hint" id="envHint">tap to open your letter</p>
+        <div class="letter" id="letter" hidden>
+          <div class="paper" id="paper">
+            <p class="dear">Dear <span data-bind="name"></span>,</p>
+            <p class="body" id="letterBody"></p>
+            <p class="sign" id="letterSign"></p>
+            <button class="skip" id="skipType" aria-label="Show full letter">
+              ⏩
+            </button>
+          </div>
+          <button class="btn" id="letterNext" hidden>Continue</button>
+        </div>
+      </section>
+
+      <!-- 5b. Wish -->
+  <section class="scene" id="s-wish">
+    <h2 class="title">Make a wish ✨</h2>
+    <p class="subtitle">for the year ahead. Type it, and I'll send it up to the stars.</p>
+    <div class="wish-box" id="wishBox">
+      <textarea id="wishText" maxlength="120" rows="3" placeholder="I wish…"></textarea>
+      <button class="btn" id="wishSend">Send it up 🏮</button>
+    </div>
+    <p class="wish-done" id="wishDone" hidden>Your wish is floating up…<br>I'll do everything I can to make it come true 💛</p>
+    <button class="btn" id="wishNext" hidden>Continue</button>
+  </section>
+
+  <!-- 6. Finale -->
+      <section class="scene" id="s-end">
+        <div class="end-emoji">🎉</div>
+        <h2 class="end-title">
+          Happy Birthday,<br /><span data-bind="name"></span>!
+        </h2>
+        <p class="end-sub" id="endMsg"></p>
+        <button class="btn ghost" id="replay">Watch again ↺</button>
+      </section>
+    </main>
+
+    <button id="musicBtn" class="music" aria-label="Toggle music" hidden>
+      🎵
+    </button>
+    <script src="script.js"></script>
+  </body>
+</html>
