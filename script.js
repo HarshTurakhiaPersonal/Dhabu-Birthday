@@ -5,11 +5,11 @@ const CONFIG = {
   dob: "2001-12-22",            // age is worked out from this (turning 25 on 22 Dec 2026)
   age: 0,
   reasons: [                    // one per balloon
-    "You remember the little things I forget",
-    "My worst days get shorter when you call",
+    "You make me want to be a better person",
+    "You're the first person I want to tell everything to",
     "Your laugh is my favourite sound",
     "The world is kinder with you in it",
-    "You believed in me when I didn't"
+    "Home isn't a place anymore. It's wherever you are"
   ],
   // Put photos in /photos and list them here. Missing files show a cute placeholder.
   photos: [
@@ -23,9 +23,13 @@ const CONFIG = {
     { src: "photos/8.jpg", caption: "Many more to come" }
   ],
   letter:
-`I keep thinking about how lucky I got with you, my love. You have seen me at my worst and stayed anyway, and I do not say thank you nearly enough for that.
+`From the day you came into my life, everything quietly became better. You are my calm, my laughter, and the safest place my heart has ever known.
 
-This year, I hope life is gentle with you, that your days are full of laughter, and that every wish you make tonight comes true. I love you, today and always.`,
+Thank you for loving me as I am, for staying through the hard days, and for making even the simplest moments feel like magic.
+
+On your birthday, my wish is simple: that you feel every bit of the love you give so freely. You deserve all the happiness in the world, and I promise to spend my life trying to give you a little of it.
+
+I love you, today and always.`,
   signoff: "Forever yours,\n",   // sender name is appended automatically
   endMessage: "Thank you for being you. I love you. Here's to another year of us. 💛",
   music: ""                     // e.g. "music/song.mp3" (optional)
